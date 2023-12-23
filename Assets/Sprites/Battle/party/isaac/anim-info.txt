@@ -1,0 +1,24 @@
+------------------------
+data1: looking to player
+data2: looking away
+------------------------
+
+idle:
+loopstart, 0, 2, 4, loopend
+loopstart, 1, 3, 5, loopend
+
+attack:
+6, 8
+7, 9
+
+cast:
+12, loopstart, 14, 16, loopend
+13, loopstart, 15, 17, loopend
+
+dead:
+18
+19
+
+damage:
+10
+11

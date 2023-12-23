@@ -11,6 +11,8 @@ public class ButtonPlus : MonoBehaviour, ISelectHandler, IDeselectHandler
     private UnityEvent m_OnSelected;
     [SerializeField]
     private UnityEvent m_OnDeselected;
+    [SerializeField]
+    private UnityEvent m_OnDisable;
 
     public void OnSelect(BaseEventData eventData)
     {
@@ -20,5 +22,10 @@ public class ButtonPlus : MonoBehaviour, ISelectHandler, IDeselectHandler
     public void OnDeselect(BaseEventData eventData)
     {
         m_OnDeselected.Invoke();
+    }
+
+    public void OnDisable()
+    {
+        m_OnDisable.Invoke();
     }
 }
